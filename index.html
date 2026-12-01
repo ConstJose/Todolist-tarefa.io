@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meu Todo</title>
+  <meta name="theme-color" content="#2f5bea">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Meu Todo</h1>
+    <p id="resumo" aria-live="polite"></p>
+
+    <form id="form">
+      <label for="nova" class="sr">Nova tarefa</label>
+      <input id="nova" placeholder="O que precisa ser feito?" autocomplete="off" required>
+      <button>Adicionar</button>
+    </form>
+
+    <ul id="lista"></ul>
+    <button id="limpar" hidden>Apagar concluídas</button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
